@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9F9">
+
+    <!-- Title -->
+    <TextView
+        android:text="Welcome Back"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Login to continue"
+        android:textSize="16sp"
+        android:textColor="#777777"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/emailInput"
+        android:hint="Email Address"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:padding="15dp"
+        android:textSize="16sp"
+        android:background="@drawable/edittext_bg"
+        android:inputType="textEmailAddress"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/passwordInput"
+        android:hint="Password"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:textSize="16sp"
+        android:padding="15dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/edittext_bg"
+        android:inputType="textPassword"/>
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/loginBtn"
+        android:text="Login"
+        android:textSize="18sp"
+        android:backgroundTint="#4A148C"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:padding="10dp"/>
+
+    <!-- Register Link -->
+    <TextView
+        android:id="@+id/registerText"
+        android:text="No account? Register now"
+        android:textSize="16sp"
+        android:textColor="#4A148C"
+        android:layout_marginTop="25dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F4F4"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Create Your Account"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Sign up to get started"
+            android:textSize="16sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/white_card_bg">
+
+            <!-- Full name -->
+            <EditText
+                android:id="@+id/edtName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Full Name"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:background="@drawable/edittext_bg"/>
+
+            <!-- Email -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Email Address"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/edittext_bg"
+                android:inputType="textEmailAddress"/>
+
+            <!-- Password -->
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Password"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/edittext_bg"
+                android:inputType="textPassword"/>
+
+            <!-- Role Selection -->
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="Select Role"
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:layout_marginTop="18dp"/>
+
+            <RadioGroup
+                android:id="@+id/rgRole"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:id="@+id/rbUser"
+                    android:checked="true"
+                    android:text="User"/>
+
+                <RadioButton
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:id="@+id/rbCompany"
+                    android:text="Company"
+                    android:layout_marginStart="25dp"/>
+            </RadioGroup>
+
+            <!-- Company Name -->
+            <EditText
+                android:id="@+id/edtCompanyName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Company Name"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/edittext_bg"
+                android:visibility="gone"/>
+
+            <!-- Company Phone -->
+            <EditText
+                android:id="@+id/edtCompanyPhone"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Company Phone"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/edittext_bg"
+                android:inputType="phone"
+                android:visibility="gone"/>
+
+            <!-- Signup Button -->
+            <Button
+                android:id="@+id/btnSignup"
+                android:text="Create Account"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="22dp"
+                android:textSize="18sp"
+                android:backgroundTint="#4A148C"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <!-- Login Link -->
+        <TextView
+            android:id="@+id/tvLogin"
+            android:text="Already have an account? Log in"
+            android:textColor="#4A148C"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+</ScrollView>

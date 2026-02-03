@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019874348252",
+    "project_id": "tourmanagementapp-b4dd5",
+    "storage_bucket": "tourmanagementapp-b4dd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019874348252:android:184297dc42dfe0c54ab819",
+        "android_client_info": {
+          "package_name": "com.manorama.tourapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7cWODOj-CfraKhfT9Zxx9Jd043ZJ6G4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
